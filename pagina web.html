@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios en la Nube - Página Ejemplo</title>
+    <style>
+        /* CSS INTERNO (SIN CAMBIOS EN ESTILOS) */
+        
+        /* Configuración global y fondo */
+        body {
+            background-color: #f0f0f0; 
+            background-image: url('fondo.jpg'); 
+            background-size: cover; 
+            background-attachment: fixed; 
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center; 
+        }
+
+        /* Contenedor Principal: Todo el sitio dentro de él */
+        .contenedor-principal {
+            width: 90%; 
+            max-width: 1200px; 
+            background-color: rgba(255, 255, 255, 0.9); 
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden; 
+        }
+
+        /* Estilo del Header */
+        .header {
+            background-color: #004d99; 
+            color: white;
+            padding: 15px 20px;
+            display: flex; 
+            align-items: center; 
+        }
+
+        .logo {
+            width: 50px; 
+            height: 50px;
+            margin-right: 20px; 
+            border-radius: 50%; 
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        /* Estilo del Contenido Principal (Body) */
+        .body-content {
+            padding: 40px 20px;
+            text-align: center;
+            min-height: 300px; 
+        }
+
+        .enlace-video {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #ff6600; 
+            color: white;
+            text-decoration: none; 
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .enlace-video:hover {
+            background-color: #cc5200;
+        }
+
+        /* Estilo del Footer */
+        .footer {
+            background-color: #333; 
+            color: white;
+            text-align: center;
+            padding: 15px 20px;
+            font-size: 0.9em;
+            border-top: 5px solid #ff6600; 
+        }
+
+        .footer p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor-principal">
+        <div class="header">
+            <img src="logo.png" alt="Logo del Sitio" class="logo">
+            <h1>Bienvenido a Nuestro Servicio</h1>
+        </div>
+
+        <div class="body-content">
+            <h2>Introducción a Servicios en la Nube</h2>
+            <p>Haz clic para ver un video sobre Cloud Computing:</p>
+            <a href="https://www.youtube.com/watch?v=CrwtnZPd6yE" target="_blank" class="enlace-video">
+                Ver Video sobre Cloud Computing
+            </a>
+            <p style="margin-top: 15px; font-style: italic;">(Fuente: YouTube - Introducción a la Nube)</p>
+        </div>
+
+        <div class="footer">
+            <p>Conceptualización de servicios en la nube</p>
+            <p>**Héctor Raúl Guevara 224065065**</p>
+            <p>guevara.gdl@gmail.com</p>
+        </div>
+    </div>
+</body>
+</html>
